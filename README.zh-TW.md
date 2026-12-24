@@ -244,7 +244,7 @@ claude plugin marketplace remove jaylooloomi
 
 ## 運作方式
 
-<p align="center"><a href="docs/demo-zh-v1.mp4"><img src="docs/demo-zh-v1.gif" alt="10 秒示範：章魚想睡 → 輸入 /sleep 8 → 戴上安全帽接手 → 開分支、上網抄最好的做法、寫 code 跑測試 → 早上報告完成" width="640"></a><br><sub>▶ 點圖看有聲版</sub></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/jaylooloomi/i-want-to-sleep@main/docs/demo-zh-v1.mp4"><img src="docs/demo-zh-v1.gif" alt="10 秒示範：章魚想睡 → 輸入 /sleep 8 → 戴上安全帽接手 → 開分支、上網抄最好的做法、寫 code 跑測試 → 早上報告完成" width="640"></a><br><sub>▶ 點圖看有聲版</sub></p>
 
 ```
 /sleep 8
