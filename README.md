@@ -244,7 +244,7 @@ Every night you close the laptop on a half-finished feature. The model has the c
 
 ## How it works
 
-<p align="center"><a href="docs/demo-en-v1.mp4"><img src="docs/demo-en-v1.gif" alt="10-second demo: sleepy octopus types /sleep 8, gears up, branches, researches, writes code, tests pass, morning report" width="640"></a><br><sub>▶ Click for the version with sound</sub></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/jaylooloomi/i-want-to-sleep@main/docs/demo-en-v1.mp4"><img src="docs/demo-en-v1.gif" alt="10-second demo: sleepy octopus types /sleep 8, gears up, branches, researches, writes code, tests pass, morning report" width="640"></a><br><sub>▶ Click for the version with sound</sub></p>
 
 ```
 /sleep 8
